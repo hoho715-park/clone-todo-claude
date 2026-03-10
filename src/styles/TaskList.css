@@ -1,0 +1,44 @@
+.task-list-container {
+  max-width: 780px;
+}
+
+.task-list-empty {
+  padding: 48px 0;
+  text-align: center;
+  color: var(--color-text-light);
+  font-size: 14px;
+}
+
+.task-list-empty-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+  opacity: 0.4;
+}
+
+.task-add-inline-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 4px;
+  color: var(--color-text-light);
+  font-size: 14px;
+  cursor: pointer;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  transition: color 0.15s;
+  margin-top: 4px;
+}
+
+.task-add-inline-btn:hover {
+  color: var(--color-primary);
+}
+
+.task-add-inline-btn .plus-icon {
+  font-size: 16px;
+  font-weight: 300;
+  opacity: 0.6;
+}
+
+.task-add-inline-btn:hover .plus-icon {
+  opacity: 1;
+}
